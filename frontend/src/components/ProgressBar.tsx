@@ -40,7 +40,7 @@ export default function ProgressBar({ currentStep }: ProgressBarProps) {
                   {isCompleted ? <Check className="w-6 h-6" /> : index + 1}
                 </div>
                 <p
-                  className={`mt-2 text-sm font-medium ${
+                  className={`mt-2 text-sm font-medium whitespace-nowrap ${
                     isCurrent ? 'text-blue-600' : 'text-gray-600'
                   }`}
                 >
