@@ -31,6 +31,10 @@ yarn-error.log*
 dist/
 .cache/
 
+# Vite
+.vite/
+*.local
+
 # Environment
 .env
 .env.local
